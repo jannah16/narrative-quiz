@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Narrative Text: Layla & Majnun</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fdf6e3;
+        }
+        .story-text {
+            font-family: 'Crimson Pro', serif;
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+        .checkbox-custom:checked + label {
+            background-color: #fef3c7;
+            border-color: #d97706;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-4xl mx-auto">
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <h1 class="text-4xl font-bold text-amber-900 mb-2">Narrative Text Learning Module</h1>
+            <p class="text-amber-700 italic">"The Eternal Echo of Layla and Majnun"</p>
+            <div class="w-24 h-1 bg-amber-600 mx-auto mt-4"></div>
+        </header>
+
+        <!-- Story Section -->
+        <section class="glass-card p-6 md:p-10 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2">The Legend of Qays and Layla</h2>
+            <div class="story-text text-gray-700 space-y-4 text-justify">
+                <p>
+                    In the golden age of Arabia, there lived a young man named Qays ibn al-Mulawwah. He was a poet of extraordinary talent, but his heart belonged entirely to one person: Layla. Their love blossomed in the simplicity of their youth, nurtured by the verses Qays composed in her honor. However, this pure affection was met with a wall of rigid tradition. Layla’s father, prioritizing tribal reputation and wealth, forbade their union and eventually married her off to a wealthy merchant named Ward.
+                </p>
+                <p>
+                    Heartbroken and shattered, Qays retreated into the wilderness. He wandered the scorching deserts, talking to animals and writing poems on the sand. His obsession grew so profound that people began to call him "Majnun"—the Madman. He did not seek madness; he simply became a vessel for a love that the physical world could not contain.
+                </p>
+                <p>
+                    Years passed, and Layla, though physically safe in her marriage, lived in a silent prison of grief. She remained loyal to the memory of Qays until her final breath. When Majnun heard of Layla's passing, he traveled to her grave one last time. There, amidst the silence of the earth, he breathed his last, finally uniting with his beloved in a realm where tribal laws and social status held no power. Their story became a symbol of "Ishq-e-Haqiqi" (Divine Love), suggesting that true devotion transcends the mortal shell.
+                </p>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section class="glass-card p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Interactive Assessment</h2>
+            
+            <div id="quiz-container">
+                <!-- SECTION 1: TRUE OR FALSE -->
+                <div class="mb-10">
+                    <h3 class="text-xl font-bold text-amber-800 mb-4 uppercase tracking-wide">Part I: True or False</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-white border rounded shadow-sm">
+                            <p class="mb-2">1. Layla's father rejected Qays primarily because Qays was not a talented poet.</p>
+                            <div class="flex gap-4">
+                                <label class="cursor-pointer"><input type="radio" name="tf1" value="True"> True</label>
+                                <label class="cursor-pointer"><input type="radio" name="tf1" value="False"> False</label>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white border rounded shadow-sm">
+                            <p class="mb-2">2. The term "Majnun" was a label given by the community, not a title Qays chose for himself.</p>
+                            <div class="flex gap-4">
+                                <label class="cursor-pointer"><input type="radio" name="tf2" value="True"> True</label>
+                                <label class="cursor-pointer"><input type="radio" name="tf2" value="False"> False</label>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white border rounded shadow-sm">
+                            <p class="mb-2">3. Ward was a poor poet who tricked Layla's father into the marriage.</p>
+                            <div class="flex gap-4">
+                                <label class="cursor-pointer"><input type="radio" name="tf3" value="True"> True</label>
+                                <label class="cursor-pointer"><input type="radio" name="tf3" value="False"> False</label>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white border rounded shadow-sm">
+                            <p class="mb-2">4. Majnun eventually found peace by living a normal life after Layla's marriage.</p>
+                            <div class="flex gap-4">
+                                <label class="cursor-pointer"><input type="radio" name="tf4" value="True"> True</label>
+                                <label class="cursor-pointer"><input type="radio" name="tf4" value="False"> False</label>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white border rounded shadow-sm">
+                            <p class="mb-2">5. The story ends with the reunion of the lovers in a spiritual realm.</p>
+                            <div class="flex gap-4">
+                                <label class="cursor-pointer"><input type="radio" name="tf5" value="True"> True</label>
+                                <label class="cursor-pointer"><input type="radio" name="tf5" value="False"> False</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 2: MATCHING -->
+                <div class="mb-10">
+                    <h3 class="text-xl font-bold text-amber-800 mb-4 uppercase tracking-wide">Part II: Matching (Vocab & Concepts)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="space-y-3">
+                            <div class="p-2 border bg-amber-50 rounded h-10 flex items-center">A. Scorching</div>
+                            <div class="p-2 border bg-amber-50 rounded h-10 flex items-center">B. Rigid</div>
+                            <div class="p-2 border bg-amber-50 rounded h-10 flex items-center">C. Transcend</div>
+                            <div class="p-2 border bg-amber-50 rounded h-10 flex items-center">D. Shattered</div>
+                            <div class="p-2 border bg-amber-50 rounded h-10 flex items-center">E. Nurtured</div>
+                        </div>
+                        <div class="space-y-3">
+                            <select id="match1" class="w-full h-10 border rounded px-2">
+                                <option value="">Match for A...</option>
+                                <option value="1">To go beyond or rise above limits</option>
+                                <option value="2">Extremely hot and burning</option>
+                                <option value="3">Uncompromising and strictly fixed</option>
+                                <option value="4">Cared for and encouraged to grow</option>
+                                <option value="5">Broken into many small pieces; devastated</option>
+                            </select>
+                            <select id="match2" class="w-full h-10 border rounded px-2">
+                                <option value="">Match for B...</option>
+                                <option value="1">To go beyond or rise above limits</option>
+                                <option value="2">Extremely hot and burning</option>
+                                <option value="3">Uncompromising and strictly fixed</option>
+                                <option value="4">Cared for and encouraged to grow</option>
+                                <option value="5">Broken into many small pieces; devastated</option>
+                            </select>
+                            <select id="match3" class="w-full h-10 border rounded px-2">
+                                <option value="">Match for C...</option>
+                                <option value="1">To go beyond or rise above limits</option>
+                                <option value="2">Extremely hot and burning</option>
+                                <option value="3">Uncompromising and strictly fixed</option>
+                                <option value="4">Cared for and encouraged to grow</option>
+                                <option value="5">Broken into many small pieces; devastated</option>
+                            </select>
+                            <select id="match4" class="w-full h-10 border rounded px-2">
+                                <option value="">Match for D...</option>
+                                <option value="1">To go beyond or rise above limits</option>
+                                <option value="2">Extremely hot and burning</option>
+                                <option value="3">Uncompromising and strictly fixed</option>
+                                <option value="4">Cared for and encouraged to grow</option>
+                                <option value="5">Broken into many small pieces; devastated</option>
+                            </select>
+                            <select id="match5" class="w-full h-10 border rounded px-2">
+                                <option value="">Match for E...</option>
+                                <option value="1">To go beyond or rise above limits</option>
+                                <option value="2">Extremely hot and burning</option>
+                                <option value="3">Uncompromising and strictly fixed</option>
+                                <option value="4">Cared for and encouraged to grow</option>
+                                <option value="5">Broken into many small pieces; devastated</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 3: MULTIPLE RESPONSE -->
+                <div class="mb-10">
+                    <h3 class="text-xl font-bold text-amber-800 mb-4 uppercase tracking-wide">Part III: Multiple Response (Select 2-3 Correct Answers)</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 border-l-4 border-blue-500 bg-blue-50">
+                            <p class="font-semibold mb-4">6. Which factors contributed to the transformation of Qays into "Majnun"?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr6" value="A" class="mr-2"> The inability of the physical world to contain his love.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr6" value="B" class="mr-2"> His voluntary decision to become a leader of the wilderness.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr6" value="C" class="mr-2"> The emotional devastation caused by societal rejection.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr6" value="D" class="mr-2"> A desire to become famous through his madness.
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="p-4 border-l-4 border-blue-500 bg-blue-50">
+                            <p class="font-semibold mb-4">7. Identify the themes explored in the story:</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr7" value="A" class="mr-2"> The conflict between tribal tradition and personal emotion.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr7" value="B" class="mr-2"> The superiority of wealth over intellectual talent.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr7" value="C" class="mr-2"> Eternal devotion that persists beyond death.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr7" value="D" class="mr-2"> The necessity of political alliances in marriage.
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="p-4 border-l-4 border-blue-500 bg-blue-50">
+                            <p class="font-semibold mb-4">8. Which descriptions accurately characterize Layla’s life after marriage?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr8" value="A" class="mr-2"> She was physically well-provided for by Ward.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr8" value="B" class="mr-2"> She lived in a constant state of emotional confinement.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr8" value="C" class="mr-2"> She forgot about Qays to focus on her new family.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr8" value="D" class="mr-2"> She remained mentally loyal to her first love.
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="p-4 border-l-4 border-blue-500 bg-blue-50">
+                            <p class="font-semibold mb-4">9. What elements of "Narrative Text" are found in the conclusion?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr9" value="A" class="mr-2"> A resolution that settles the primary conflict.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr9" value="B" class="mr-2"> A moral or symbolic message (Coda).
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr9" value="C" class="mr-2"> A new complication that leads to a sequel.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr9" value="D" class="mr-2"> A shift in the physical setting to a spiritual realm.
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="p-4 border-l-4 border-blue-500 bg-blue-50">
+                            <p class="font-semibold mb-4">10. Select the correct symbolic interpretations from the story:</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr10" value="A" class="mr-2"> The desert symbolizes isolation and inner emptiness.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr10" value="B" class="mr-2"> The grave symbolizes the finality of human suffering.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr10" value="C" class="mr-2"> The poetry symbolizes a weapon used for tribal warfare.
+                                </label>
+                                <label class="flex items-center p-3 bg-white border rounded cursor-pointer hover:bg-blue-50">
+                                    <input type="checkbox" name="mr10" value="D" class="mr-2"> The "vessel" symbolizes the human capacity for deep emotion.
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 4: HOTS MULTIPLE CHOICE -->
+                <div class="mb-10">
+                    <h3 class="text-xl font-bold text-amber-800 mb-4 uppercase tracking-wide">Part IV: HOTS Multiple Choice (A-E)</h3>
+                    
+                    <div class="space-y-8">
+                        <!-- Q11 -->
+                        <div class="p-4 border-l-4 border-amber-500 bg-amber-50">
+                            <p class="font-semibold text-lg mb-4">11. Analyze the cultural context: Why was the father's rejection considered a "wall of rigid tradition"?</p>
+                            <div class="space-y-2">
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc11" value="A" class="mr-2"> A. Because he built a literal stone wall around his house.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc11" value="B" class="mr-2"> B. Because tribal laws prioritized social rank and reputation over individual love.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc11" value="C" class="mr-2"> C. Because Qays did not follow the traditional way of writing poetry.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc11" value="D" class="mr-2"> D. Because Layla's father wanted to break the tradition of arranged marriages.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc11" value="E" class="mr-2"> E. Because the community demanded that poets should remain single.
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Q12 -->
+                        <div class="p-4 border-l-4 border-amber-500 bg-amber-50">
+                            <p class="font-semibold text-lg mb-4">12. What is the most likely reason the author described Layla's marriage as a "silent prison of grief"?</p>
+                            <div class="space-y-2">
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc12" value="A" class="mr-2"> A. To show that she was physically harmed by her husband.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc12" value="B" class="mr-2"> B. To contrast her external comfort with her internal emotional suffering.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc12" value="C" class="mr-2"> C. To suggest that she was kept in a room without windows.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc12" value="D" class="mr-2"> D. To criticize her for not trying to escape her house.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc12" value="E" class="mr-2"> E. To prove that silence is the best way to handle sadness.
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Q13 -->
+                        <div class="p-4 border-l-4 border-amber-500 bg-amber-50">
+                            <p class="font-semibold text-lg mb-4">13. Evaluate the transformation of Qays into Majnun. What does this suggest about the power of love in this narrative?</p>
+                            <div class="space-y-2">
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc13" value="A" class="mr-2"> A. Love is a destructive force that should be avoided.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc13" value="B" class="mr-2"> B. Love can lead to the loss of one's identity and social standing.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc13" value="C" class="mr-2"> C. Love is a transcendental force that can override human logic and survival instincts.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc13" value="D" class="mr-2"> D. Love is only valid if it is recognized and approved by the family.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc13" value="E" class="mr-2"> E. Madness is the only way to prove that someone is a good poet.
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Q14 -->
+                        <div class="p-4 border-l-4 border-amber-500 bg-amber-50">
+                            <p class="font-semibold text-lg mb-4">14. If the story had a "Happy Ending" where they married, how would it change the theme of "Ishq-e-Haqiqi"?</p>
+                            <div class="space-y-2">
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc14" value="A" class="mr-2"> A. It would strengthen the spiritual aspect of their love.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc14" value="B" class="mr-2"> B. It would shift the focus from a spiritual, eternal connection to a worldly, physical one.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc14" value="C" class="mr-2"> C. It would prove that the father was right all along.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc14" value="D" class="mr-2"> D. It would make the story more realistic but less poetic.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc14" value="E" class="mr-2"> E. The concept of "Madness" would become more important to the plot.
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Q15 -->
+                        <div class="p-4 border-l-4 border-amber-500 bg-amber-50">
+                            <p class="font-semibold text-lg mb-4">15. What is the significance of the "silence of the earth" in the final scene?</p>
+                            <div class="space-y-2">
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc15" value="A" class="mr-2"> A. It represents the lack of communication between the two tribes.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc15" value="B" class="mr-2"> B. It provides a peaceful contrast to the loud, chaotic world of societal rules.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc15" value="C" class="mr-2"> C. It suggests that death is a lonely and quiet experience.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc15" value="D" class="mr-2"> D. It indicates that the poet has finally run out of words.
+                                </label>
+                                <label class="block p-3 bg-white border rounded hover:bg-amber-100 cursor-pointer">
+                                    <input type="radio" name="mc15" value="E" class="mr-2"> E. It symbolizes the father's final victory over the lovers.
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button onclick="calculateScore()" class="w-full bg-amber-700 text-white font-bold py-4 rounded-lg hover:bg-amber-800 transition duration-300 shadow-lg">
+                SUBMIT ALL ANSWERS
+            </button>
+
+            <div id="result" class="mt-8 hidden p-6 rounded-lg text-center shadow-inner">
+                <h3 class="text-3xl font-bold mb-2" id="score-text"></h3>
+                <p id="feedback-text" class="text-lg mb-4"></p>
+                <button onclick="resetQuiz()" class="text-amber-700 underline font-semibold">Reset & Retake Quiz</button>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function calculateScore() {
+            let score = 0;
+            const totalItems = 20; // 5 TF, 5 Match, 5 MR, 5 MC
+
+            // 1. True/False (5 pts each)
+            if (document.querySelector('input[name="tf1"]:checked')?.value === 'False') score += 5;
+            if (document.querySelector('input[name="tf2"]:checked')?.value === 'True') score += 5;
+            if (document.querySelector('input[name="tf3"]:checked')?.value === 'False') score += 5;
+            if (document.querySelector('input[name="tf4"]:checked')?.value === 'False') score += 5;
+            if (document.querySelector('input[name="tf5"]:checked')?.value === 'True') score += 5;
+
+            // 2. Matching (5 pts each)
+            if (document.getElementById('match1').value === '2') score += 5; // A. Scorching -> 2
+            if (document.getElementById('match2').value === '3') score += 5; // B. Rigid -> 3
+            if (document.getElementById('match3').value === '1') score += 5; // C. Transcend -> 1
+            if (document.getElementById('match4').value === '5') score += 5; // D. Shattered -> 5
+            if (document.getElementById('match5').value === '4') score += 5; // E. Nurtured -> 4
+
+            // 3. Multiple Response (5 pts each - All correct for full pts)
+            // MR6: A, C
+            const mr6 = Array.from(document.querySelectorAll('input[name="mr6"]:checked')).map(e => e.value);
+            if(mr6.length === 2 && mr6.includes('A') && mr6.includes('C')) score += 5;
+            
+            // MR7: A, C
+            const mr7 = Array.from(document.querySelectorAll('input[name="mr7"]:checked')).map(e => e.value);
+            if(mr7.length === 2 && mr7.includes('A') && mr7.includes('C')) score += 5;
+
+            // MR8: A, B, D
+            const mr8 = Array.from(document.querySelectorAll('input[name="mr8"]:checked')).map(e => e.value);
+            if(mr8.length === 3 && mr8.includes('A') && mr8.includes('B') && mr8.includes('D')) score += 5;
+
+            // MR9: A, B, D
+            const mr9 = Array.from(document.querySelectorAll('input[name="mr9"]:checked')).map(e => e.value);
+            if(mr9.length === 3 && mr9.includes('A') && mr9.includes('B') && mr9.includes('D')) score += 5;
+
+            // MR10: A, D
+            const mr10 = Array.from(document.querySelectorAll('input[name="mr10"]:checked')).map(e => e.value);
+            if(mr10.length === 2 && mr10.includes('A') && mr10.includes('D')) score += 5;
+
+            // 4. Multiple Choice (5 pts each)
+            if (document.querySelector('input[name="mc11"]:checked')?.value === 'B') score += 5;
+            if (document.querySelector('input[name="mc12"]:checked')?.value === 'B') score += 5;
+            if (document.querySelector('input[name="mc13"]:checked')?.value === 'C') score += 5;
+            if (document.querySelector('input[name="mc14"]:checked')?.value === 'B') score += 5;
+            if (document.querySelector('input[name="mc15"]:checked')?.value === 'B') score += 5;
+
+            // Show result
+            const resultDiv = document.getElementById('result');
+            const scoreText = document.getElementById('score-text');
+            const feedbackText = document.getElementById('feedback-text');
+
+            resultDiv.classList.remove('hidden');
+            scoreText.innerText = `Final Score: ${score}/100`;
+
+            if (score === 100) {
+                resultDiv.className = 'mt-8 p-6 rounded-lg text-center bg-green-100 text-green-800 shadow-inner';
+                feedbackText.innerText = "Perfect! You have fully mastered the analytical aspects of this text.";
+            } else if (score >= 75) {
+                resultDiv.className = 'mt-8 p-6 rounded-lg text-center bg-blue-100 text-blue-800 shadow-inner';
+                feedbackText.innerText = "Great job! You have a very strong understanding of the narrative.";
+            } else if (score >= 50) {
+                resultDiv.className = 'mt-8 p-6 rounded-lg text-center bg-yellow-100 text-yellow-800 shadow-inner';
+                feedbackText.innerText = "Good effort. Try to review the multiple response and matching sections again.";
+            } else {
+                resultDiv.className = 'mt-8 p-6 rounded-lg text-center bg-red-100 text-red-800 shadow-inner';
+                feedbackText.innerText = "Review the story carefully and pay attention to the symbolic meanings of the words.";
+            }
+
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        }
+
+        function resetQuiz() {
+            const inputs = document.querySelectorAll('input[type="radio"], input[type="checkbox"]');
+            inputs.forEach(input => input.checked = false);
+            const selects = document.querySelectorAll('select');
+            selects.forEach(s => s.selectedIndex = 0);
+            document.getElementById('result').classList.add('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
